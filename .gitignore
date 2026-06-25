@@ -1,0 +1,21 @@
+# Byte-compiled files
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Operating System artifacts
+.DS_Store
+Thumbs.db
+
+# Generated assets and build outputs (from the mandelbrot script)
+mandelbrot_palette_*.png
+mandelbrot_text_preview.txt
+*.pyw
+*~
+
+# Logs, databases, or other temporary files
+*.log
+database.sqlite
